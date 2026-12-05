@@ -32,6 +32,9 @@ jobs:
       - name: Install exactly what the lockfile says
         run: npm ci
 
+      - name: Install the browser the tests drive
+        run: npx playwright install --with-deps chromium
+
       - name: Test
         run: npm test
 
