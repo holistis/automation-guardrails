@@ -1,6 +1,6 @@
 {
   "name": "automation-guardrails",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Two small, framework-agnostic guardrails for Playwright/Puppeteer: verify you're on the page you think you're on, and fill contenteditable/rich-text editors without the silent double-write bug.",
   "type": "module",
   "main": "index.js",
